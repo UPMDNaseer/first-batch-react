@@ -1,0 +1,27 @@
+.memberCard {
+  background-color: white;
+  border: 2px solid #ff9800;
+  padding: 20px;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.memberCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.memberCard h2 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.member-sub-heading {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
